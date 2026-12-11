@@ -23,7 +23,6 @@ SOP ini bertujuan menjaga ketertiban dan kejelasan administrasi peminjaman peral
 - Pengiriman dilakukan **paling lambat pukul 14.00**.
 - Sertakan **alasan peminjaman** pada pengajuan.
 
-> [!WARNING]
 > Pengajuan yang dikirim setelah pukul 14.00 atau tanpa daftar, foto, dan alasan belum dapat diproses.
 
 ### 3. Pengambilan Alat
@@ -48,5 +47,5 @@ SOP ini bertujuan menjaga ketertiban dan kejelasan administrasi peminjaman peral
 
 ## Referensi
 
-- Jadwal Ruangan — [lab.maiswantoro.my.id](https://lab.maiswantoro.my.id)
-- SOP Pertemuan — `pages/sop/meeting.md`
+- **Jadwal Ruangan:** [lab.maiswantoro.my.id](https://lab.maiswantoro.my.id)
+- **SOP Pertemuan:** [Dokumen SOP Pertemuan](/sop/meeting.md)

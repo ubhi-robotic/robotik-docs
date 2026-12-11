@@ -16,7 +16,18 @@ export default {
     },
     {
       group: "Pertemuan",
-      pages: ["meetings/schedule", "meetings/template", "meetings/pertemuan_1"],
+      pages: [
+        "meetings/schedule",
+        "meetings/template",
+        {
+          group: "2026-2027",
+          pages: ["meetings/2026-2027/pertemuan_1"],
+        },
+        {
+          group: "2025-2026",
+          pages: ["meetings/2025-2026/pertemuan_1"],
+        },
+      ],
     },
     {
       group: "Kompetisi",
@@ -28,11 +39,8 @@ export default {
         "sop/index",
         "sop/meeting",
         "sop/borrowing-equipment",
-        "sop/submitting-projects",
         "sop/competition-preparation",
         "sop/publishing-documentation",
-        "sop/git-workflow",
-        "sop/hardware-safety",
         "sop/electrical-safety",
         "sop/laboratory-cleanliness",
       ],

@@ -67,6 +67,6 @@ Materi dibagi ke dalam tiga divisi: **Pemrograman**, **Elektronika**, dan **Desa
 
 ## Referensi
 
-- Jadwal Pertemuan — `pages/meetings/schedule.md`
-- Template Pertemuan — `pages/meetings/template.md`
-- Dokumentasi Pertemuan 1 — `pages/meetings/pertemuan_1.md`
+- **Jadwal Pertemuan:** [Jadwal Pertemuan](/meetings/schedule.md)
+- **Template Pertemuan:** [Template Pertemuan](/meetings/template.md)
+- **Dokumentasi Pertemuan 1:** [Pertemuan Awal Tahun Ajaran 2025/2026](/meetings/2025-2026/pertemuan_1.md)
